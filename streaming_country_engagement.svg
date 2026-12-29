@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" width="720" height="334" style="font-family: Arial, Helvetica, sans-serif; background:#ffffff;">
+<rect width="720" height="334" rx="10" fill="#ffffff" stroke="#e4e6e9"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#141619">Average Watch Hours by Country</text>
+<text x="24" y="50" font-size="12" fill="#525860">Germany leads engagement at 287.9 hrs/user; USA leads total subscribers (158)</text>
+<text x="183" y="88" font-size="12" fill="#141619" text-anchor="end">Germany</text>
+<rect x="195" y="76" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="76" width="440.0" height="18" rx="4" fill="#1a7360"/>
+<text x="643.0" y="89" font-size="12" font-weight="700" fill="#141619">287.9 hrs</text>
+<text x="183" y="122" font-size="12" fill="#141619" text-anchor="end">France</text>
+<rect x="195" y="110" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="110" width="396.6" height="18" rx="4" fill="#2f8572"/>
+<text x="599.6" y="123" font-size="12" font-weight="700" fill="#141619">259.5 hrs</text>
+<text x="183" y="156" font-size="12" fill="#141619" text-anchor="end">Canada</text>
+<rect x="195" y="144" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="144" width="386.7" height="18" rx="4" fill="#2f8572"/>
+<text x="589.7" y="157" font-size="12" font-weight="700" fill="#141619">253.0 hrs</text>
+<text x="183" y="190" font-size="12" fill="#141619" text-anchor="end">USA</text>
+<rect x="195" y="178" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="178" width="384.1" height="18" rx="4" fill="#6ea89b"/>
+<text x="587.1" y="191" font-size="12" font-weight="700" fill="#141619">251.3 hrs</text>
+<text x="183" y="224" font-size="12" fill="#141619" text-anchor="end">Australia</text>
+<rect x="195" y="212" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="212" width="381.1" height="18" rx="4" fill="#6ea89b"/>
+<text x="584.1" y="225" font-size="12" font-weight="700" fill="#141619">249.4 hrs</text>
+<text x="183" y="258" font-size="12" fill="#141619" text-anchor="end">UK</text>
+<rect x="195" y="246" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="246" width="366.5" height="18" rx="4" fill="#6ea89b"/>
+<text x="569.5" y="259" font-size="12" font-weight="700" fill="#141619">239.8 hrs</text>
+<text x="183" y="292" font-size="12" fill="#141619" text-anchor="end">India</text>
+<rect x="195" y="280" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="280" width="362.8" height="18" rx="4" fill="#6ea89b"/>
+<text x="565.8" y="293" font-size="12" font-weight="700" fill="#141619">237.4 hrs</text>
+</svg>

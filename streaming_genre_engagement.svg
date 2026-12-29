@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" width="720" height="334" style="font-family: Arial, Helvetica, sans-serif; background:#ffffff;">
+<rect width="720" height="334" rx="10" fill="#ffffff" stroke="#e4e6e9"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#141619">Average Watch Hours by Favourite Genre</text>
+<text x="24" y="50" font-size="12" fill="#525860">Source: streaming_service_data.csv (1,000 active users | Mean: 254.5 hrs)</text>
+<text x="183" y="88" font-size="12" fill="#141619" text-anchor="end">Comedy</text>
+<rect x="195" y="76" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="76" width="440.0" height="18" rx="4" fill="#1a7360"/>
+<text x="643.0" y="89" font-size="12" font-weight="700" fill="#141619">263.4 hrs</text>
+<text x="183" y="122" font-size="12" fill="#141619" text-anchor="end">Documentary</text>
+<rect x="195" y="110" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="110" width="434.4" height="18" rx="4" fill="#2f8572"/>
+<text x="637.4" y="123" font-size="12" font-weight="700" fill="#141619">260.1 hrs</text>
+<text x="183" y="156" font-size="12" fill="#141619" text-anchor="end">Romance</text>
+<rect x="195" y="144" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="144" width="431.2" height="18" rx="4" fill="#2f8572"/>
+<text x="634.2" y="157" font-size="12" font-weight="700" fill="#141619">258.2 hrs</text>
+<text x="183" y="190" font-size="12" fill="#141619" text-anchor="end">Horror</text>
+<rect x="195" y="178" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="178" width="428.1" height="18" rx="4" fill="#6ea89b"/>
+<text x="631.1" y="191" font-size="12" font-weight="700" fill="#141619">256.3 hrs</text>
+<text x="183" y="224" font-size="12" fill="#141619" text-anchor="end">Sci-Fi</text>
+<rect x="195" y="212" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="212" width="419.9" height="18" rx="4" fill="#6ea89b"/>
+<text x="622.9" y="225" font-size="12" font-weight="700" fill="#141619">251.4 hrs</text>
+<text x="183" y="258" font-size="12" fill="#141619" text-anchor="end">Drama</text>
+<rect x="195" y="246" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="246" width="416.8" height="18" rx="4" fill="#6ea89b"/>
+<text x="619.8" y="259" font-size="12" font-weight="700" fill="#141619">249.6 hrs</text>
+<text x="183" y="292" font-size="12" fill="#141619" text-anchor="end">Action</text>
+<rect x="195" y="280" width="440" height="18" rx="4" fill="#f2f3f5"/>
+<rect x="195" y="280" width="405.7" height="18" rx="4" fill="#6ea89b"/>
+<text x="608.7" y="293" font-size="12" font-weight="700" fill="#141619">242.9 hrs</text>
+</svg>
